@@ -35,3 +35,9 @@ After you have prepared the import settings, right-clicking one or multiple asep
 There will be a popup asking you to specify the import settings for those files. Choose one and click OK, then the import will be done in a fraction of seconds.
 
 After that you will notice some asset files appearing in `Config/MetaSprite` directory. Those assets records the import settings you used for each file, so next time you do the import you don't need to specify the settings again.
+
+## 4. What's next?
+
+Now that you have familarized the basic workflow of the plugin, you can unleash its full power by taking advantage of its metadata features, so you can comment out layers/tags, control object positions, manipulating colliders, and much more. Checkout [metadata][metadata-page] page for more info.
+
+[metadata-page]: [/WeAthFolD/MetaSprite/wiki/Metadata]
