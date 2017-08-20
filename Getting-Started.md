@@ -13,7 +13,7 @@ Before importing an aseprite file, you have to create an ASE Import Settings fir
 
 The created settings in the inspector specifies how one or some aseprite files are to be imported. One import settings is usually created and reused among same group of sprite files (e.g. all sprites of player).
 
-*image to import settings*
+[[https://github.com/WeAthFoLD/MetaSprite/raw/master/Images/ImportSettings.png]]
 
 Properties explained:
 
