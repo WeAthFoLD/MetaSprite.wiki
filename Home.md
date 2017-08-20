@@ -1,3 +1,5 @@
-Welcome to the MetaSprite wiki!
+Welcome to the MetaSprite wiki! This wiki contains documentation for the usage of the importer, as well as other information.
 
-Document WIP...
+See [Getting Started][getting-started] if you are new to MetaSprite.
+
+[getting-started]: /WeAthFoLD/MetaSprite/wiki/Getting-Started
