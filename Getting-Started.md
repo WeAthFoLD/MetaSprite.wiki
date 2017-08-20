@@ -40,4 +40,4 @@ After that you will notice some asset files appearing in `Config/MetaSprite` dir
 
 Now that you have familarized the basic workflow of the plugin, you can unleash its full power by taking advantage of its metadata features, so you can comment out layers/tags, control object positions, manipulating colliders, and much more. Checkout [metadata][metadata-page] page for more info.
 
-[metadata-page]: [/WeAthFolD/MetaSprite/wiki/Metadata]
+[metadata-page]: /WeAthFolD/MetaSprite/wiki/Metadata
