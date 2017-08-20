@@ -1,6 +1,6 @@
 You can use specially named layers and frame tags to make MetaSprite perform certain special actions in the importer. Those features are called **metadata feature**. Example of an aseprite file using several metadata features:
 
-*image*
+[[https://github.com/WeAthFoLD/MetaSprite/blob/master/Images/MetadataExample.png]]
 
 ## 1. Commenting
 
