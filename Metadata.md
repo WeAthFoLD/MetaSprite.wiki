@@ -24,7 +24,7 @@ To be more precise, a valid meta layer's name is in either of the following synt
 * `@actionName`
 * `@actionName(par1, par2, ...)`
 
-where a parameter can be either a number (`1.0`, `-1234`, `3.14159e3`) or a string (`"abcdef"`, `"233333"`). Parameters are used by actions for extra information.
+where a parameter can be either a number (`1.0`, `-1234`, `3.14159e3`), a string (`"abcdef"`, `"233333"`) or a boolean (`true` or `false`). Parameters are used by actions for extra information.
 
 Currently implemented layer actions are:
 
