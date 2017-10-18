@@ -2,12 +2,6 @@ Sometimes, you want to control the content of certain layers in more details, or
 
 Sub Image is implemented through two action layers: `@sub` and `@subImage`.
 
-Usage example:
-
-![](https://raw.githubusercontent.com/WeAthFoLD/MetaSprite/master/Images/SubImages.png)
-
-Here the `effect` sub image is created to put that layer into the `_EffectSprite` sub object.
-
 ## `@sub` action layer
 
 syntax: `@sub("subImageName")`
@@ -19,3 +13,9 @@ This is the layer where you draw the content of sub image. Each sub image is dis
 syntax: `@subImage("subImageName", "childObjectName")`
 
 Every sub image should have one `@subImage` layer to specify the child object which the animation should be targeted. If you don't have this layer, that sub image will get ignored.
+
+## Usage example
+
+![](https://raw.githubusercontent.com/WeAthFoLD/MetaSprite/master/Images/SubImages.png)
+
+Here the `effect` sub image is created to put that layer into the `_EffectSprite` sub object.
