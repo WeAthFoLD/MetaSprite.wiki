@@ -2,7 +2,11 @@ Sometimes, you want to control the content of certain layers in more details, or
 
 Sub Image is implemented through two action layers: `@sub` and `@subImage`.
 
+Usage example:
+
 ![](https://raw.githubusercontent.com/WeAthFoLD/MetaSprite/master/Images/SubImages.png)
+
+Here the `effect` sub image is created to put that layer into the `_EffectSprite` sub object.
 
 ## `@sub` action layer
 
