@@ -1,4 +1,4 @@
-Sometimes, you want to control the content of certain layers in more details, or give them some special twist. The Sub image feature allows you to seperate out layers, create their animations into different sub objects, and handle them independently.
+Sometimes, you want to control the content of certain layers in more details, or give them some special twist. The Sub Image feature allows you to seperate out layers, create their animations into different sub objects, and handle them independently.
 
 Sub Image is implemented through two action layers: `@sub` and `@subImage`.
 
