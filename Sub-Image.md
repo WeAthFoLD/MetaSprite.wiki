@@ -1,0 +1,15 @@
+Sometimes, you want to control the content of certain layers in more details, or give them some special twist. The Sub image feature allows you to seperate out layers, create their animations into different sub objects, and handle them independently.
+
+Sub Image is implemented through two action layers: `@sub` and `@subImage`.
+
+## `@sub` action layer
+
+syntax: `@sub("subImageName")`
+
+This is the layer where you draw the content of sub image. Each sub image is discriminated by the first `subImageName` argument. There can be multiple `@sub` layers for same sub image.
+
+## `@subImage` action layer
+
+syntax: `@subImage("subImageName", "childObjectName")`
+
+Every sub image should have one `@subImage` layer to specify the child object which the animation should be targeted. If you don't have this layer, that sub image will get ignored.
