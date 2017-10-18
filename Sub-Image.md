@@ -2,6 +2,8 @@ Sometimes, you want to control the content of certain layers in more details, or
 
 Sub Image is implemented through two action layers: `@sub` and `@subImage`.
 
+![](https://raw.githubusercontent.com/WeAthFoLD/MetaSprite/master/Images/SubImages.png)
+
 ## `@sub` action layer
 
 syntax: `@sub("subImageName")`
