@@ -46,6 +46,6 @@ Layer syntax: `@event("messageName" [, param])`
 
 Usage: Create an animation event at the given frames with an optional parameter to send. Only frames that have any pixels actually drawn are included.
 
-## 3.4 @sub and @subImage Action
+## 3.4 @sub and @subTarget Action
 
 Those actions are related to sub image generation. Refer to [Sub Image](/WeAthFoLD/MetaSprite/wiki/SubImage) for more details.
