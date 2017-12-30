@@ -30,9 +30,11 @@ Currently implemented layer actions are:
 
 ## 3.1 @boxCollider Action
 
-Layer syntax: `@boxCollider("child object name")`
+Layer syntax: `@boxCollider("child object name" [, true/false])`
 
-Usage: Manipulates the BoxCollider2D component in the specified child object, to match the position of minimum bounding rect in each frame. If a frame doesn't have any pixels, the BoxCollider2D is disabled in that frame.
+Usage: Manipulates the BoxCollider2D component in the specified child object, to match the position of minimum bounding rect in each frame. 
+
+If a frame doesn't have any pixels, the BoxCollider2D is disabled in that frame by default. You can disable this behaviour by passing an additional `false` argument.
 
 ## 3.2 @transform Action
 
