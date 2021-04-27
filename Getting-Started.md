@@ -1,3 +1,4 @@
+**THIS Wiki is outdated, TODO: Add scriptable pipeline info**
 
 This page will quickly get you started in importing animation using MetaSprite.
 
